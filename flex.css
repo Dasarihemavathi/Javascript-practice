@@ -1,0 +1,34 @@
+
+ *{
+    padding:0%;
+    margin:0%;
+
+ }
+ 
+ 
+.container{
+    display: flex;
+    
+    .fruits{
+        display: flex;
+        border:10px solid black;
+        width:fit-content;
+        padding:50px;
+        background-color: pink;
+        list-style: none;
+        flex-direction: column;
+
+    }
+    .vegetables{
+        display: flex;
+        border:10px solid black;
+        width:fit-content;
+        padding:50px;
+        background-color: pink;
+        list-style: none;
+        flex-direction: column;
+
+    }
+
+
+}

@@ -1,0 +1,30 @@
+*{
+    padding:0%;
+    margin:0%;
+}
+.container{
+    .navbar{
+        display:flex;
+        gap: 30px;
+      
+        justify-content: space-between;
+        padding:20px;
+        align-items: center;
+
+        .logo{
+            font-size: 35px;
+            color: aqua;
+            text-transform:capitalize;
+
+        }
+        .elements{
+            font-size: 25px;
+            color: aqua;
+            text-decoration: none;
+            text-transform: capitalize;
+            justify-content: space-between;
+            align-items: center;
+            gap: 50px;
+        }
+    }
+}

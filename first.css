@@ -1,0 +1,66 @@
+h1{
+    
+    text-align:center;
+    /* k; left right  starrt end*/
+    /* text-decoration:overline;,underline,line-through */
+    /* text-decoration:line-through; */
+    /* text-transform:capitalize,uppercase,lowercase; */
+    font-size:6rem;
+    /* font-family:cursive; */
+    font-weight:900;
+    font-style:italic;
+    color:blue;
+    background-color:pink;
+    
+
+
+   
+   
+    
+}
+p{
+    text-align:center;
+    /* text-align:justify; */
+    font-family:serif;
+    /* font-weight:bold; */
+    /* font-weight:lighter; */
+
+
+
+
+}
+a{
+
+    text-decoration:none;
+
+}
+h2{
+    /* text-transform:uppercase   ; */
+    /* text-transform:capitalize; */
+    text-align:center;
+    font-family:serif;
+    text-decoration:underline;
+    text-transform:capitalize;
+
+}
+ol{
+    li{
+
+        font-size:2rem;
+        text-transform:capitalize;
+        font-weight:bold;
+        list-style:circle;
+       
+       
+
+    }
+}
+h3{
+    background-color:red;
+    color:white;
+    width:300px;
+}
+
+
+
+
